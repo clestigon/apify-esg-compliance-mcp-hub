@@ -1,0 +1,498 @@
+[
+  {
+    "id": "ZESun9fqe5m0tTZ9F",
+    "slug": "greenpulse-edge-green-buildings-esg-leads-api",
+    "title": "GreenPulse — EDGE Green Buildings & ESG Leads API",
+    "url": "https://apify.com/clestigon/greenpulse-edge-green-buildings-esg-leads-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": false,
+    "inputFields": [],
+    "map": {
+      "query": null,
+      "country": null,
+      "maxItems": null
+    }
+  },
+  {
+    "id": "fOvBN8s1o0U9fpHNd",
+    "slug": "autoagency-verified-ai-automation-partners-leads-api",
+    "title": "AutoAgency — Verified AI, RevOps & Fintech Agencies Leads API",
+    "url": "https://apify.com/clestigon/autoagency-verified-ai-automation-partners-leads-api",
+    "description": "",
+    "category": "other",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "ecosystems",
+      "searchQuery",
+      "countryFilter",
+      "tierFilter",
+      "enrichWebsiteContacts",
+      "maxItems"
+    ],
+    "map": {
+      "query": "searchQuery",
+      "country": "countryFilter",
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "bzNY72OdiMxLxvNBi",
+    "slug": "bimpulse-bimobject-building-materials-manufacturers-api",
+    "title": "BIMpulse — BIMobject Building Materials & Manufacturers API",
+    "url": "https://apify.com/clestigon/bimpulse-bimobject-building-materials-manufacturers-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": false,
+    "inputFields": [],
+    "map": {
+      "query": null,
+      "country": null,
+      "maxItems": null
+    }
+  },
+  {
+    "id": "iP9H62L9wpoWDXAlu",
+    "slug": "wellpulse-iwbi-well-certified-buildings-esg-leads-api",
+    "title": "WellPulse — IWBI WELL Certified Healthy Buildings & ESG API",
+    "url": "https://apify.com/clestigon/wellpulse-iwbi-well-certified-buildings-esg-leads-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": false,
+    "inputFields": [],
+    "map": {
+      "query": null,
+      "country": null,
+      "maxItems": null
+    }
+  },
+  {
+    "id": "W8CZIrlWRBqxcjdK7",
+    "slug": "ecodeclare-epd-c2c-api",
+    "title": "EcoDeclare — EPD International, C2C & ILFI Declare Red List API",
+    "url": "https://apify.com/clestigon/ecodeclare-epd-c2c-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "registries",
+      "searchQuery",
+      "csiDivision",
+      "declarationStatuses",
+      "customUrls",
+      "maxItems",
+      "includeLiveFetch"
+    ],
+    "map": {
+      "query": "searchQuery",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "DRK4MhX0KARsmb2hC",
+    "slug": "breeampulse-greenbooklive-breeam-epd-api",
+    "title": "BreeamPulse — BRE GreenBookLive, BREEAM & EN 15804 EPD API",
+    "url": "https://apify.com/clestigon/breeampulse-greenbooklive-breeam-epd-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "targetSchemes",
+      "searchQuery",
+      "country",
+      "breeamRating",
+      "directUrls",
+      "enrichWebsiteContacts",
+      "maxItems"
+    ],
+    "map": {
+      "query": "searchQuery",
+      "country": "country",
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "lR5EY9JC1zPMfMWDs",
+    "slug": "keymarkpulse-cen-heat-pump-solar-keymark-api",
+    "title": "KeymarkPulse — CEN Heat Pump & Solar KEYMARK Certified API",
+    "url": "https://apify.com/clestigon/keymarkpulse-cen-heat-pump-solar-keymark-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": false,
+    "inputFields": [],
+    "map": {
+      "query": null,
+      "country": null,
+      "maxItems": null
+    }
+  },
+  {
+    "id": "4EoWSiGXAEPUYuab8",
+    "slug": "blueangelpulse-german-blue-angel-iso14024-ecolabel-api",
+    "title": "BlueAngelPulse — German Blue Angel ISO 14024 Ecolabel API",
+    "url": "https://apify.com/clestigon/blueangelpulse-german-blue-angel-iso14024-ecolabel-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "searchQuery",
+      "deUzCode",
+      "categoryFilter",
+      "countryFilter",
+      "customUrls",
+      "maxItems",
+      "includeLiveFetch"
+    ],
+    "map": {
+      "query": "searchQuery",
+      "country": "countryFilter",
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "P2SckIoh8Moka6Phh",
+    "slug": "greensealpulse-certified-pfas-free-products-facilities-api",
+    "title": "GreenSealPulse — Green Seal PFAS-Free Products & Facilities API",
+    "url": "https://apify.com/clestigon/greensealpulse-certified-pfas-free-products-facilities-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "searchQuery",
+      "gsStandardCode",
+      "categoryFilter",
+      "pfasFreeOnly",
+      "customUrls",
+      "maxItems",
+      "includeLiveFetch"
+    ],
+    "map": {
+      "query": "searchQuery",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "eg0OP6AuQXJVEGaMS",
+    "slug": "epeatpulse-green-it-servers-solar-registry-api",
+    "title": "EpeatPulse — EPEAT 2.0 Green IT, Servers & Solar Hardware API",
+    "url": "https://apify.com/clestigon/epeatpulse-green-it-servers-solar-registry-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "productCategory",
+      "epeatVersion",
+      "epeatTier",
+      "climatePlusOnly",
+      "manufacturerFilter",
+      "includeRegistrySummary",
+      "productDetailUrls",
+      "maxItems"
+    ],
+    "map": {
+      "query": null,
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "qwrh9zANc3eEz5krN",
+    "slug": "spotpulse-ul-greenguard-ecologo-leed-products-api",
+    "title": "SpotPulse — UL SPOT GREENGUARD Gold, ECOLOGO & LEED v5 API",
+    "url": "https://apify.com/clestigon/spotpulse-ul-greenguard-ecologo-leed-products-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "certificationProgram",
+      "csiDivisionFilter",
+      "ratingSystemCredit",
+      "keyword",
+      "includeCatalogSummary",
+      "maxItems"
+    ],
+    "map": {
+      "query": "keyword",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "sjYafhBmDCW4ENBsH",
+    "slug": "euroventpulse-hvac-datacenter-cooling-prodbim-api",
+    "title": "EuroventPulse — Certified HVAC, Data Center Cooling & BIM API",
+    "url": "https://apify.com/clestigon/euroventpulse-hvac-datacenter-cooling-prodbim-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "programmeCode",
+      "applicationSector",
+      "brandKeyword",
+      "prodBimReadyOnly",
+      "includeProgrammeSummaries",
+      "maxItems"
+    ],
+    "map": {
+      "query": "brandKeyword",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "BjMAuCe4jP1933h0L",
+    "slug": "coolroofpulse-crrc-roof-wall-sri-directory-api",
+    "title": "CoolRoofPulse — CRRC Cool Roof & Wall SRI Directory API",
+    "url": "https://apify.com/clestigon/coolroofpulse-crrc-roof-wall-sri-directory-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "directoryType",
+      "productType",
+      "slopeType",
+      "minInitialSri",
+      "minAgedSri",
+      "leedCompliantOnly",
+      "keyword",
+      "fetchLiveSsr",
+      "maxItems"
+    ],
+    "map": {
+      "query": "keyword",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "TJnJjQgZkWUjhI5D2",
+    "slug": "srccpulse-solar-thermal-og100-og300-suef-directory-api",
+    "title": "SrccPulse — ICC-SRCC Solar Thermal OG-100, OG-300 & SUEF API",
+    "url": "https://apify.com/clestigon/srccpulse-solar-thermal-og100-og300-suef-directory-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "programType",
+      "minSuef",
+      "energyStarEligibleOnly",
+      "keyword",
+      "fetchLiveSsr",
+      "maxItems"
+    ],
+    "map": {
+      "query": "keyword",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "CtaFEzd3Q6S5XKL5q",
+    "slug": "phiuspulse-passive-building-windows-hrv-api",
+    "title": "PhiusPulse — PHIUS Passive Building Windows & HRV/ERV API",
+    "url": "https://apify.com/clestigon/phiuspulse-passive-building-windows-hrv-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "recordCategory",
+      "climateZone",
+      "frameMaterial",
+      "operationType",
+      "maxUValueIp",
+      "keyword",
+      "startUrls",
+      "includeBaselineFallback",
+      "maxItems"
+    ],
+    "map": {
+      "query": "keyword",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "sx2iNv8hyUHUeiuNE",
+    "slug": "greentagpulse-global-greentag-esg-epd-msd-api",
+    "title": "GreenTagPulse - Global GreenTag GreenRate, PHD, EPD & MSD API",
+    "url": "https://apify.com/clestigon/greentagpulse-global-greentag-esg-epd-msd-api",
+    "description": "",
+    "category": "regional-ecolabels",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "registries",
+      "manufacturerQuery",
+      "productQuery",
+      "greenRateLevel",
+      "phdRating",
+      "epdStandard",
+      "includeUnderRenewal",
+      "maxItems",
+      "useLiveFetch",
+      "outputFormat"
+    ],
+    "map": {
+      "query": "manufacturerQuery",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "q5yGVbNcEXvtDtdwl",
+    "slug": "scsfloorscorepulse-scs-floorscore-iaq-gold-epd-api",
+    "title": "ScsFloorScorePulse - SCS FloorScore, Indoor Advantage & EPD",
+    "url": "https://apify.com/clestigon/scsfloorscorepulse-scs-floorscore-iaq-gold-epd-api",
+    "description": "",
+    "category": "regional-ecolabels",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "programs",
+      "productIds",
+      "manufacturerQuery",
+      "productQuery",
+      "registrationNumber",
+      "maxItems",
+      "useLiveFetch",
+      "outputFormat"
+    ],
+    "map": {
+      "query": "manufacturerQuery",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "g1l3JPlp08BrE0yK5",
+    "slug": "criglppulse-cri-green-label-plus-soa-iaq-api",
+    "title": "CriGlpPulse - CRI Green Label Plus & Seal of Approval IAQ API",
+    "url": "https://apify.com/clestigon/criglppulse-cri-green-label-plus-soa-iaq-api",
+    "description": "",
+    "category": "regional-ecolabels",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "programs",
+      "manufacturerQuery",
+      "glpCategoryCode",
+      "certificateId",
+      "maxItems",
+      "useLiveFetch",
+      "outputFormat"
+    ],
+    "map": {
+      "query": "manufacturerQuery",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "5UE8GmWx6y5jK7MFv",
+    "slug": "sgbcpulse-sgbc-sgbp-green-building-suppliers-api",
+    "title": "SgbcPulse - SGBC SGBP Green Building Products & B2B API",
+    "url": "https://apify.com/clestigon/sgbcpulse-sgbc-sgbp-green-building-suppliers-api",
+    "description": "",
+    "category": "regional-ecolabels",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "category",
+      "keyword",
+      "tickRating",
+      "activeOnly",
+      "includeCompanyDetails",
+      "maxItems"
+    ],
+    "map": {
+      "query": "keyword",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "aILj5rUBRnOzFQws4",
+    "slug": "gecapulse-geca-iso14024-green-star-products-api",
+    "title": "GecaPulse - GECA ISO 14024 & Green Star Products API",
+    "url": "https://apify.com/clestigon/gecapulse-geca-iso14024-green-star-products-api",
+    "description": "",
+    "category": "regional-ecolabels",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "category",
+      "producer",
+      "keyword",
+      "greenStarOnly",
+      "maxItems"
+    ],
+    "map": {
+      "query": "keyword",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "os4j5WzSPrA1vkv2V",
+    "slug": "gotspulse-gots-grts-organic-textile-suppliers-api",
+    "title": "GotsPulse - GOTS v8.1 & GRTS Organic Textile Suppliers API",
+    "url": "https://apify.com/clestigon/gotspulse-gots-grts-organic-textile-suppliers-api",
+    "description": "",
+    "category": "supply-chain",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "country",
+      "productCategory",
+      "gtbid",
+      "keyword",
+      "includeSupplierDetails",
+      "maxItems"
+    ],
+    "map": {
+      "query": "keyword",
+      "country": "country",
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "rW2BvcDoJfOgqLnm3",
+    "slug": "pefcpulse-pefc-timber-chain-of-custody-eudr-api",
+    "title": "PefcPulse - PEFC Timber Chain of Custody & EUDR API",
+    "url": "https://apify.com/clestigon/pefcpulse-pefc-timber-chain-of-custody-eudr-api",
+    "description": "",
+    "category": "supply-chain",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "country",
+      "certificateType",
+      "certificateStatus",
+      "certificateOrLicenceNumber",
+      "keyword",
+      "maxItems"
+    ],
+    "map": {
+      "query": "keyword",
+      "country": "country",
+      "maxItems": "maxItems"
+    }
+  }
+]

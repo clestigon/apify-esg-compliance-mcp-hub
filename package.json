@@ -1,0 +1,41 @@
+{
+  "name": "apify-esg-compliance-mcp-hub",
+  "version": "1.0.0",
+  "description": "MCP server exposing 22 Apify actors for ESG, green-building certification, ecolabel and supply-chain traceability lead generation.",
+  "type": "module",
+  "bin": {
+    "apify-esg-compliance-mcp": "src/server.js"
+  },
+  "main": "src/server.js",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "start": "node src/server.js",
+    "catalog": "node scripts/build-catalog.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "esg",
+    "green-building",
+    "breeam",
+    "leed",
+    "epd",
+    "ecolabel",
+    "b2b-leads",
+    "supply-chain",
+    "gots",
+    "pefc"
+  ],
+  "author": "CLESTIGON LABS",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  }
+}

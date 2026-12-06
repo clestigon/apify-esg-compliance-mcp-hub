@@ -1,0 +1,145 @@
+# Apify ESG Compliance MCP Hub
+
+> One MCP server, 22 production Apify actors for **ESG, green-building certification, ecolabel and supply-chain traceability** data.
+
+Ask your AI agent plain questions — it picks the right registry, runs the actor, and hands back structured records.
+
+```
+"Find BREEAM-certified HVAC manufacturers in the UK with EPDs"
+"Which GOTS-certified organic cotton mills ship to the EU?"
+"List PEFC chain-of-custody sawmills flagged for EUDR due diligence"
+```
+
+## Why this exists
+
+Certification data lives in ~20 separate registries — BRE GreenBookLive, UL SPOT, GECA, SGBC, GreenTag, GOTS, PEFC, EPEAT, Blue Angel, Green Seal, CRI, SCS, Eurovent, CRRC, SRCC, Phius, IWBI, EDGE, BIMobject, EPD International, ILFI Declare. Each has its own search form, its own pagination and no API.
+
+This MCP server wraps one Apify actor per registry, normalises them behind four tools, and lets an agent query all of them from one conversation.
+
+## Install
+
+```bash
+npm install -g apify-esg-compliance-mcp-hub
+# or run from source
+git clone https://github.com/clestigon/apify-esg-compliance-mcp-hub
+cd apify-esg-compliance-mcp-hub && npm install
+```
+
+Get an Apify token from <https://console.apify.com/account/integrations> and expose it as `APIFY_TOKEN`.
+
+### Claude Desktop / Claude Code
+
+`claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "esg-compliance": {
+      "command": "npx",
+      "args": ["-y", "apify-esg-compliance-mcp-hub"],
+      "env": { "APIFY_TOKEN": "apify_api_xxx" }
+    }
+  }
+}
+```
+
+### Cursor / VS Code / Continue / Cline
+
+Same JSON block under `mcpServers` in the client's MCP settings file.
+
+### n8n / any MCP host over stdio
+
+```bash
+APIFY_TOKEN=apify_api_xxx node src/server.js
+```
+
+## Tools
+
+| Tool | Purpose |
+|---|---|
+| `esg_list_actors` | Browse the catalog — filter by `category` or `keyword` |
+| `esg_search` | Run one actor synchronously and return dataset items (≤5 min) |
+| `esg_run_async` | Start a long run, get `runId` + `datasetId` |
+| `esg_get_run_items` | Page through a dataset later |
+
+`esg_search` accepts a friendly shape and maps it onto each actor's real input field, so you do not need to memorise per-actor schemas:
+
+```json
+{ "actor": "breeam", "query": "heat pump", "country": "United Kingdom", "maxItems": 25 }
+```
+
+Anything exotic: pass the raw actor input through `input` — it wins over the friendly fields.
+
+Resource: `esg://catalog` returns the full machine-readable catalog (slug, id, category, mapped fields, store URL).
+
+## Actor catalog
+
+### green-building
+
+| Actor | What it returns |
+|---|---|
+| [`greenpulse-edge-green-buildings-esg-leads-api`](https://apify.com/clestigon/greenpulse-edge-green-buildings-esg-leads-api) | GreenPulse — EDGE Green Buildings & ESG Leads API |
+| [`bimpulse-bimobject-building-materials-manufacturers-api`](https://apify.com/clestigon/bimpulse-bimobject-building-materials-manufacturers-api) | BIMpulse — BIMobject Building Materials & Manufacturers API |
+| [`wellpulse-iwbi-well-certified-buildings-esg-leads-api`](https://apify.com/clestigon/wellpulse-iwbi-well-certified-buildings-esg-leads-api) | WellPulse — IWBI WELL Certified Healthy Buildings & ESG API |
+| [`breeampulse-greenbooklive-breeam-epd-api`](https://apify.com/clestigon/breeampulse-greenbooklive-breeam-epd-api) | BreeamPulse — BRE GreenBookLive, BREEAM & EN 15804 EPD API |
+| [`spotpulse-ul-greenguard-ecologo-leed-products-api`](https://apify.com/clestigon/spotpulse-ul-greenguard-ecologo-leed-products-api) | SpotPulse — UL SPOT GREENGUARD Gold, ECOLOGO & LEED v5 API |
+| [`euroventpulse-hvac-datacenter-cooling-prodbim-api`](https://apify.com/clestigon/euroventpulse-hvac-datacenter-cooling-prodbim-api) | EuroventPulse — Certified HVAC, Data Center Cooling & BIM API |
+| [`coolroofpulse-crrc-roof-wall-sri-directory-api`](https://apify.com/clestigon/coolroofpulse-crrc-roof-wall-sri-directory-api) | CoolRoofPulse — CRRC Cool Roof & Wall SRI Directory API |
+| [`srccpulse-solar-thermal-og100-og300-suef-directory-api`](https://apify.com/clestigon/srccpulse-solar-thermal-og100-og300-suef-directory-api) | SrccPulse — ICC-SRCC Solar Thermal OG-100, OG-300 & SUEF API |
+| [`phiuspulse-passive-building-windows-hrv-api`](https://apify.com/clestigon/phiuspulse-passive-building-windows-hrv-api) | PhiusPulse — PHIUS Passive Building Windows & HRV/ERV API |
+
+### product-certification
+
+| Actor | What it returns |
+|---|---|
+| [`ecodeclare-epd-c2c-api`](https://apify.com/clestigon/ecodeclare-epd-c2c-api) | EcoDeclare — EPD International, C2C & ILFI Declare Red List API |
+| [`keymarkpulse-cen-heat-pump-solar-keymark-api`](https://apify.com/clestigon/keymarkpulse-cen-heat-pump-solar-keymark-api) | KeymarkPulse — CEN Heat Pump & Solar KEYMARK Certified API |
+| [`blueangelpulse-german-blue-angel-iso14024-ecolabel-api`](https://apify.com/clestigon/blueangelpulse-german-blue-angel-iso14024-ecolabel-api) | BlueAngelPulse — German Blue Angel ISO 14024 Ecolabel API |
+| [`greensealpulse-certified-pfas-free-products-facilities-api`](https://apify.com/clestigon/greensealpulse-certified-pfas-free-products-facilities-api) | GreenSealPulse — Green Seal PFAS-Free Products & Facilities API |
+| [`epeatpulse-green-it-servers-solar-registry-api`](https://apify.com/clestigon/epeatpulse-green-it-servers-solar-registry-api) | EpeatPulse — EPEAT 2.0 Green IT, Servers & Solar Hardware API |
+
+### regional-ecolabels
+
+| Actor | What it returns |
+|---|---|
+| [`greentagpulse-global-greentag-esg-epd-msd-api`](https://apify.com/clestigon/greentagpulse-global-greentag-esg-epd-msd-api) | GreenTagPulse — Global GreenTag GreenRate, PHD, EPD & MSD API |
+| [`scsfloorscorepulse-scs-floorscore-iaq-gold-epd-api`](https://apify.com/clestigon/scsfloorscorepulse-scs-floorscore-iaq-gold-epd-api) | ScsFloorScorePulse — SCS FloorScore, Indoor Advantage & EPD |
+| [`criglppulse-cri-green-label-plus-soa-iaq-api`](https://apify.com/clestigon/criglppulse-cri-green-label-plus-soa-iaq-api) | CriGlpPulse — CRI Green Label Plus & Seal of Approval IAQ API |
+| [`sgbcpulse-sgbc-sgbp-green-building-suppliers-api`](https://apify.com/clestigon/sgbcpulse-sgbc-sgbp-green-building-suppliers-api) | SgbcPulse — SGBC SGBP Green Building Products & B2B API |
+| [`gecapulse-geca-iso14024-green-star-products-api`](https://apify.com/clestigon/gecapulse-geca-iso14024-green-star-products-api) | GecaPulse — GECA ISO 14024 & Green Star Products API |
+
+### supply-chain
+
+| Actor | What it returns |
+|---|---|
+| [`gotspulse-gots-grts-organic-textile-suppliers-api`](https://apify.com/clestigon/gotspulse-gots-grts-organic-textile-suppliers-api) | GotsPulse — GOTS v8.1 & GRTS Organic Textile Suppliers API |
+| [`pefcpulse-pefc-timber-chain-of-custody-eudr-api`](https://apify.com/clestigon/pefcpulse-pefc-timber-chain-of-custody-eudr-api) | PefcPulse — PEFC Timber Chain of Custody & EUDR API |
+
+### other
+
+| Actor | What it returns |
+|---|---|
+| [`autoagency-verified-ai-automation-partners-leads-api`](https://apify.com/clestigon/autoagency-verified-ai-automation-partners-leads-api) | AutoAgency — Verified AI, RevOps & Fintech Agencies Leads API |
+
+## Pricing
+
+Each actor is pay-per-result on Apify: **$6.00 per 1,000 dataset items** ($0.006/item) plus a $0.05/1k actor-start event. Apify gives every new account free monthly usage credits, so smoke tests are free.
+
+## Output shape
+
+Every actor returns JSON objects with a stable envelope: `recordId`, `recordType`, the certified entity (`manufacturer` / `companyName` / `projectName`), certification identifiers (`certificationScheme`, `certificateNumber`, `validUntil`), classification (`csiMasterFormat`, `productCategory`) and contact fields when `enrichWebsiteContacts` is on. Fields absent from a registry are `null` rather than missing, so downstream schemas stay stable.
+
+## Data notes
+
+Records are compiled from public certification directories and normalised into one envelope. Always verify a certificate against the issuing body before contractual use: registries change daily and this project is a discovery layer, not a legal record.
+
+## Development
+
+```bash
+npm run catalog   # regenerate src/actors.json from the live Apify account
+node scripts/smoke-test.mjs   # end-to-end: stdio handshake + one real run
+```
+
+## License
+
+MIT © CLESTIGON LABS
