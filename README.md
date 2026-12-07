@@ -1,6 +1,6 @@
 # Apify ESG Compliance MCP Hub
 
-> One MCP server, 22 production Apify actors for **ESG, green-building certification, ecolabel and supply-chain traceability** data.
+> One MCP server, 26 production Apify actors for **ESG, green-building certification, ecolabel and supply-chain traceability** data.
 
 Ask your AI agent plain questions — it picks the right registry, runs the actor, and hands back structured records.
 
@@ -78,43 +78,47 @@ Resource: `esg://catalog` returns the full machine-readable catalog (slug, id, c
 
 | Actor | What it returns |
 |---|---|
-| [`greenpulse-edge-green-buildings-esg-leads-api`](https://apify.com/clestigon/greenpulse-edge-green-buildings-esg-leads-api) | GreenPulse — EDGE Green Buildings & ESG Leads API |
 | [`bimpulse-bimobject-building-materials-manufacturers-api`](https://apify.com/clestigon/bimpulse-bimobject-building-materials-manufacturers-api) | BIMpulse — BIMobject Building Materials & Manufacturers API |
-| [`wellpulse-iwbi-well-certified-buildings-esg-leads-api`](https://apify.com/clestigon/wellpulse-iwbi-well-certified-buildings-esg-leads-api) | WellPulse — IWBI WELL Certified Healthy Buildings & ESG API |
 | [`breeampulse-greenbooklive-breeam-epd-api`](https://apify.com/clestigon/breeampulse-greenbooklive-breeam-epd-api) | BreeamPulse — BRE GreenBookLive, BREEAM & EN 15804 EPD API |
-| [`spotpulse-ul-greenguard-ecologo-leed-products-api`](https://apify.com/clestigon/spotpulse-ul-greenguard-ecologo-leed-products-api) | SpotPulse — UL SPOT GREENGUARD Gold, ECOLOGO & LEED v5 API |
-| [`euroventpulse-hvac-datacenter-cooling-prodbim-api`](https://apify.com/clestigon/euroventpulse-hvac-datacenter-cooling-prodbim-api) | EuroventPulse — Certified HVAC, Data Center Cooling & BIM API |
 | [`coolroofpulse-crrc-roof-wall-sri-directory-api`](https://apify.com/clestigon/coolroofpulse-crrc-roof-wall-sri-directory-api) | CoolRoofPulse — CRRC Cool Roof & Wall SRI Directory API |
-| [`srccpulse-solar-thermal-og100-og300-suef-directory-api`](https://apify.com/clestigon/srccpulse-solar-thermal-og100-og300-suef-directory-api) | SrccPulse — ICC-SRCC Solar Thermal OG-100, OG-300 & SUEF API |
+| [`euroventpulse-hvac-datacenter-cooling-prodbim-api`](https://apify.com/clestigon/euroventpulse-hvac-datacenter-cooling-prodbim-api) | EuroventPulse — Certified HVAC, Data Center Cooling & BIM API |
+| [`greenpulse-edge-green-buildings-esg-leads-api`](https://apify.com/clestigon/greenpulse-edge-green-buildings-esg-leads-api) | GreenPulse — EDGE Green Buildings & ESG Leads API |
 | [`phiuspulse-passive-building-windows-hrv-api`](https://apify.com/clestigon/phiuspulse-passive-building-windows-hrv-api) | PhiusPulse — PHIUS Passive Building Windows & HRV/ERV API |
-
+| [`spotpulse-ul-greenguard-ecologo-leed-products-api`](https://apify.com/clestigon/spotpulse-ul-greenguard-ecologo-leed-products-api) | SpotPulse — UL SPOT GREENGUARD Gold, ECOLOGO & LEED v5 API |
+| [`srccpulse-solar-thermal-og100-og300-suef-directory-api`](https://apify.com/clestigon/srccpulse-solar-thermal-og100-og300-suef-directory-api) | SrccPulse — ICC-SRCC Solar Thermal OG-100, OG-300 & SUEF API |
+| [`wellpulse-iwbi-well-certified-buildings-esg-leads-api`](https://apify.com/clestigon/wellpulse-iwbi-well-certified-buildings-esg-leads-api) | WellPulse — IWBI WELL Certified Healthy Buildings & ESG API |
 ### product-certification
 
 | Actor | What it returns |
 |---|---|
-| [`ecodeclare-epd-c2c-api`](https://apify.com/clestigon/ecodeclare-epd-c2c-api) | EcoDeclare — EPD International, C2C & ILFI Declare Red List API |
-| [`keymarkpulse-cen-heat-pump-solar-keymark-api`](https://apify.com/clestigon/keymarkpulse-cen-heat-pump-solar-keymark-api) | KeymarkPulse — CEN Heat Pump & Solar KEYMARK Certified API |
 | [`blueangelpulse-german-blue-angel-iso14024-ecolabel-api`](https://apify.com/clestigon/blueangelpulse-german-blue-angel-iso14024-ecolabel-api) | BlueAngelPulse — German Blue Angel ISO 14024 Ecolabel API |
-| [`greensealpulse-certified-pfas-free-products-facilities-api`](https://apify.com/clestigon/greensealpulse-certified-pfas-free-products-facilities-api) | GreenSealPulse — Green Seal PFAS-Free Products & Facilities API |
+| [`ecodeclare-epd-c2c-api`](https://apify.com/clestigon/ecodeclare-epd-c2c-api) | EcoDeclare — EPD International, C2C & ILFI Declare Red List API |
 | [`epeatpulse-green-it-servers-solar-registry-api`](https://apify.com/clestigon/epeatpulse-green-it-servers-solar-registry-api) | EpeatPulse — EPEAT 2.0 Green IT, Servers & Solar Hardware API |
-
+| [`greensealpulse-certified-pfas-free-products-facilities-api`](https://apify.com/clestigon/greensealpulse-certified-pfas-free-products-facilities-api) | GreenSealPulse — Green Seal PFAS-Free Products & Facilities API |
+| [`keymarkpulse-cen-heat-pump-solar-keymark-api`](https://apify.com/clestigon/keymarkpulse-cen-heat-pump-solar-keymark-api) | KeymarkPulse — CEN Heat Pump & Solar KEYMARK Certified API |
+| [`passivehousepulse-phi-certified-components-phpp-api`](https://apify.com/clestigon/passivehousepulse-phi-certified-components-phpp-api) | PassiveHousePulse — PHI Certified Components 2.0 & PHPP API |
+| [`tcocertpulse-tco-certified-gen10-green-it-hardware-api`](https://apify.com/clestigon/tcocertpulse-tco-certified-gen10-green-it-hardware-api) | TcoCertPulse — TCO Certified Gen 10 Green IT Hardware API |
 ### regional-ecolabels
 
 | Actor | What it returns |
 |---|---|
-| [`greentagpulse-global-greentag-esg-epd-msd-api`](https://apify.com/clestigon/greentagpulse-global-greentag-esg-epd-msd-api) | GreenTagPulse — Global GreenTag GreenRate, PHD, EPD & MSD API |
-| [`scsfloorscorepulse-scs-floorscore-iaq-gold-epd-api`](https://apify.com/clestigon/scsfloorscorepulse-scs-floorscore-iaq-gold-epd-api) | ScsFloorScorePulse — SCS FloorScore, Indoor Advantage & EPD |
-| [`criglppulse-cri-green-label-plus-soa-iaq-api`](https://apify.com/clestigon/criglppulse-cri-green-label-plus-soa-iaq-api) | CriGlpPulse — CRI Green Label Plus & Seal of Approval IAQ API |
-| [`sgbcpulse-sgbc-sgbp-green-building-suppliers-api`](https://apify.com/clestigon/sgbcpulse-sgbc-sgbp-green-building-suppliers-api) | SgbcPulse — SGBC SGBP Green Building Products & B2B API |
-| [`gecapulse-geca-iso14024-green-star-products-api`](https://apify.com/clestigon/gecapulse-geca-iso14024-green-star-products-api) | GecaPulse — GECA ISO 14024 & Green Star Products API |
-
+| [`criglppulse-cri-green-label-plus-soa-iaq-api`](https://apify.com/clestigon/criglppulse-cri-green-label-plus-soa-iaq-api) | CriGlpPulse - CRI Green Label Plus & Seal of Approval IAQ API |
+| [`gecapulse-geca-iso14024-green-star-products-api`](https://apify.com/clestigon/gecapulse-geca-iso14024-green-star-products-api) | GecaPulse - GECA ISO 14024 & Green Star Products API |
+| [`greentagpulse-global-greentag-esg-epd-msd-api`](https://apify.com/clestigon/greentagpulse-global-greentag-esg-epd-msd-api) | GreenTagPulse - Global GreenTag GreenRate, PHD, EPD & MSD API |
+| [`scsfloorscorepulse-scs-floorscore-iaq-gold-epd-api`](https://apify.com/clestigon/scsfloorscorepulse-scs-floorscore-iaq-gold-epd-api) | ScsFloorScorePulse - SCS FloorScore, Indoor Advantage & EPD |
+| [`sgbcpulse-sgbc-sgbp-green-building-suppliers-api`](https://apify.com/clestigon/sgbcpulse-sgbc-sgbp-green-building-suppliers-api) | SgbcPulse - SGBC SGBP Green Building Products & B2B API |
 ### supply-chain
 
 | Actor | What it returns |
 |---|---|
-| [`gotspulse-gots-grts-organic-textile-suppliers-api`](https://apify.com/clestigon/gotspulse-gots-grts-organic-textile-suppliers-api) | GotsPulse — GOTS v8.1 & GRTS Organic Textile Suppliers API |
-| [`pefcpulse-pefc-timber-chain-of-custody-eudr-api`](https://apify.com/clestigon/pefcpulse-pefc-timber-chain-of-custody-eudr-api) | PefcPulse — PEFC Timber Chain of Custody & EUDR API |
+| [`gotspulse-gots-grts-organic-textile-suppliers-api`](https://apify.com/clestigon/gotspulse-gots-grts-organic-textile-suppliers-api) | GotsPulse - GOTS v8.1 & GRTS Organic Textile Suppliers API |
+| [`pefcpulse-pefc-timber-chain-of-custody-eudr-api`](https://apify.com/clestigon/pefcpulse-pefc-timber-chain-of-custody-eudr-api) | PefcPulse - PEFC Timber Chain of Custody & EUDR API |
+### compliance
 
+| Actor | What it returns |
+|---|---|
+| [`echasvhcpulse-eu-reach-svhc-echa-chem-api`](https://apify.com/clestigon/echasvhcpulse-eu-reach-svhc-echa-chem-api) | EchaSvhcPulse — EU REACH SVHC 253 & ECHA CHEM API |
+| [`fedramppulse-us-fedramp-marketplace-3pao-cloud-api`](https://apify.com/clestigon/fedramppulse-us-fedramp-marketplace-3pao-cloud-api) | FedRampPulse — US FedRAMP Marketplace & 3PAO Cloud API |
 ### other
 
 | Actor | What it returns |

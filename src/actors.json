@@ -494,5 +494,102 @@
       "country": "country",
       "maxItems": "maxItems"
     }
+  },
+  {
+    "id": "tUEGyP6tK4pZd3GLx",
+    "slug": "echasvhcpulse-eu-reach-svhc-echa-chem-api",
+    "title": "EchaSvhcPulse — EU REACH SVHC 253 & ECHA CHEM API",
+    "url": "https://apify.com/clestigon/echasvhcpulse-eu-reach-svhc-echa-chem-api",
+    "description": "",
+    "category": "compliance",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "query",
+      "casNumbers",
+      "ecNumbers",
+      "reasonFilter",
+      "includedAfter",
+      "maxItems",
+      "liveFetch"
+    ],
+    "map": {
+      "query": "query",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "Gc6Y3aN4XUtGRIxBg",
+    "slug": "fedramppulse-us-fedramp-marketplace-3pao-cloud-api",
+    "title": "FedRampPulse — US FedRAMP Marketplace & 3PAO Cloud API",
+    "url": "https://apify.com/clestigon/fedramppulse-us-fedramp-marketplace-3pao-cloud-api",
+    "description": "",
+    "category": "compliance",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "datasetType",
+      "query",
+      "status",
+      "impactLevel",
+      "serviceModel",
+      "smallBusinessOnly",
+      "agencyFilter",
+      "maxItems",
+      "liveFetch"
+    ],
+    "map": {
+      "query": "query",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "pAoqoufNHVHQlmMlt",
+    "slug": "tcocertpulse-tco-certified-gen10-green-it-hardware-api",
+    "title": "TcoCertPulse — TCO Certified Gen 10 Green IT Hardware API",
+    "url": "https://apify.com/clestigon/tcocertpulse-tco-certified-gen10-green-it-hardware-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "category",
+      "brand",
+      "query",
+      "certifiedAfter",
+      "activeOnly",
+      "maxItems",
+      "liveFetch"
+    ],
+    "map": {
+      "query": "query",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "uBaUI0g5ckujyyKRm",
+    "slug": "passivehousepulse-phi-certified-components-phpp-api",
+    "title": "PassiveHousePulse — PHI Certified Components 2.0 & PHPP API",
+    "url": "https://apify.com/clestigon/passivehousepulse-phi-certified-components-phpp-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "category",
+      "efficiencyClass",
+      "climateZone",
+      "query",
+      "maxItems",
+      "liveFetch"
+    ],
+    "map": {
+      "query": "query",
+      "country": null,
+      "maxItems": "maxItems"
+    }
   }
 ]

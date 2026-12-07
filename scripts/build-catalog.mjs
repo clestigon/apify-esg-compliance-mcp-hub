@@ -17,10 +17,12 @@ const CATEGORY = (n) => {
   if (/ecodeclare|epeat|blueangel|greenseal|keymark/.test(n)) return 'product-certification';
   if (/gots|pefc/.test(n)) return 'supply-chain';
   if (/sgbc|geca|greentag|scsfloor|criglp/.test(n)) return 'regional-ecolabels';
+  if (/tcocert|passivehouse/.test(n)) return 'product-certification';
+  if (/echa|fedramp/.test(n)) return 'compliance';
   return 'other';
 };
 
-const TEXT = ['searchQuery', 'keyword', 'searchKeyword', 'manufacturerQuery', 'brandKeyword', 'certificateHolder', 'producer', 'productQuery'];
+const TEXT = ['query', 'searchQuery', 'keyword', 'searchKeyword', 'manufacturerQuery', 'brandKeyword', 'certificateHolder', 'producer', 'productQuery'];
 const COUNTRY = ['country', 'countryFilter'];
 const MAX = ['maxItems', 'maxPages'];
 
