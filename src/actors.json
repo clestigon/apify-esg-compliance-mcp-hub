@@ -6,7 +6,7 @@
     "url": "https://apify.com/clestigon/greenpulse-edge-green-buildings-esg-leads-api",
     "description": "",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": false,
     "inputFields": [],
     "map": {
@@ -22,7 +22,7 @@
     "url": "https://apify.com/clestigon/autoagency-verified-ai-automation-partners-leads-api",
     "description": "",
     "category": "other",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "ecosystems",
@@ -45,7 +45,7 @@
     "url": "https://apify.com/clestigon/bimpulse-bimobject-building-materials-manufacturers-api",
     "description": "",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": false,
     "inputFields": [],
     "map": {
@@ -61,7 +61,7 @@
     "url": "https://apify.com/clestigon/wellpulse-iwbi-well-certified-buildings-esg-leads-api",
     "description": "",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": false,
     "inputFields": [],
     "map": {
@@ -77,7 +77,7 @@
     "url": "https://apify.com/clestigon/ecodeclare-epd-c2c-api",
     "description": "",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "registries",
@@ -101,7 +101,7 @@
     "url": "https://apify.com/clestigon/breeampulse-greenbooklive-breeam-epd-api",
     "description": "",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "targetSchemes",
@@ -125,7 +125,7 @@
     "url": "https://apify.com/clestigon/keymarkpulse-cen-heat-pump-solar-keymark-api",
     "description": "",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": false,
     "inputFields": [],
     "map": {
@@ -141,7 +141,7 @@
     "url": "https://apify.com/clestigon/blueangelpulse-german-blue-angel-iso14024-ecolabel-api",
     "description": "",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "searchQuery",
@@ -165,7 +165,7 @@
     "url": "https://apify.com/clestigon/greensealpulse-certified-pfas-free-products-facilities-api",
     "description": "",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "searchQuery",
@@ -189,7 +189,7 @@
     "url": "https://apify.com/clestigon/epeatpulse-green-it-servers-solar-registry-api",
     "description": "",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "productCategory",
@@ -214,7 +214,7 @@
     "url": "https://apify.com/clestigon/spotpulse-ul-greenguard-ecologo-leed-products-api",
     "description": "",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "certificationProgram",
@@ -237,7 +237,7 @@
     "url": "https://apify.com/clestigon/euroventpulse-hvac-datacenter-cooling-prodbim-api",
     "description": "",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "programmeCode",
@@ -260,7 +260,7 @@
     "url": "https://apify.com/clestigon/coolroofpulse-crrc-roof-wall-sri-directory-api",
     "description": "",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "directoryType",
@@ -286,7 +286,7 @@
     "url": "https://apify.com/clestigon/srccpulse-solar-thermal-og100-og300-suef-directory-api",
     "description": "",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "programType",
@@ -309,7 +309,7 @@
     "url": "https://apify.com/clestigon/phiuspulse-passive-building-windows-hrv-api",
     "description": "",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "recordCategory",
@@ -335,7 +335,7 @@
     "url": "https://apify.com/clestigon/greentagpulse-global-greentag-esg-epd-msd-api",
     "description": "",
     "category": "regional-ecolabels",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "registries",
@@ -362,7 +362,7 @@
     "url": "https://apify.com/clestigon/scsfloorscorepulse-scs-floorscore-iaq-gold-epd-api",
     "description": "",
     "category": "regional-ecolabels",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "programs",
@@ -387,7 +387,7 @@
     "url": "https://apify.com/clestigon/criglppulse-cri-green-label-plus-soa-iaq-api",
     "description": "",
     "category": "regional-ecolabels",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "programs",
@@ -411,7 +411,7 @@
     "url": "https://apify.com/clestigon/sgbcpulse-sgbc-sgbp-green-building-suppliers-api",
     "description": "",
     "category": "regional-ecolabels",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "category",
@@ -434,7 +434,7 @@
     "url": "https://apify.com/clestigon/gecapulse-geca-iso14024-green-star-products-api",
     "description": "",
     "category": "regional-ecolabels",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "category",
@@ -456,7 +456,7 @@
     "url": "https://apify.com/clestigon/gotspulse-gots-grts-organic-textile-suppliers-api",
     "description": "",
     "category": "supply-chain",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "country",
@@ -479,7 +479,7 @@
     "url": "https://apify.com/clestigon/pefcpulse-pefc-timber-chain-of-custody-eudr-api",
     "description": "",
     "category": "supply-chain",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "country",
@@ -502,7 +502,7 @@
     "url": "https://apify.com/clestigon/echasvhcpulse-eu-reach-svhc-echa-chem-api",
     "description": "",
     "category": "compliance",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "query",
@@ -526,7 +526,7 @@
     "url": "https://apify.com/clestigon/fedramppulse-us-fedramp-marketplace-3pao-cloud-api",
     "description": "",
     "category": "compliance",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "datasetType",
@@ -552,7 +552,7 @@
     "url": "https://apify.com/clestigon/tcocertpulse-tco-certified-gen10-green-it-hardware-api",
     "description": "",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "category",
@@ -576,7 +576,7 @@
     "url": "https://apify.com/clestigon/passivehousepulse-phi-certified-components-phpp-api",
     "description": "",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "category",
@@ -590,6 +590,233 @@
       "query": "query",
       "country": null,
       "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "crYWt5HJ3qhuAkBxg",
+    "slug": "smdrmedpulse-singapore-hsa-medical-device-register-api",
+    "title": "SmdrMedPulse — Singapore HSA Medical Device Register API",
+    "url": "https://apify.com/clestigon/smdrmedpulse-singapore-hsa-medical-device-register-api",
+    "description": "",
+    "category": "compliance",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "query",
+      "medicalDeviceClass",
+      "medicalSpecialityArea",
+      "registrantName",
+      "productOwnerCountry",
+      "onlySaMD",
+      "maxItems",
+      "maxModelsPerDevice",
+      "dataGovSgApiKey"
+    ],
+    "map": {
+      "query": "query",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "XvYtmFaBTGuVV15ST",
+    "slug": "gemsenergypulse-australia-nz-gems-energy-rating-api",
+    "title": "GemsEnergyPulse — Australia & NZ GEMS Energy Rating API",
+    "url": "https://apify.com/clestigon/gemsenergypulse-australia-nz-gems-energy-rating-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "category",
+      "query",
+      "brand",
+      "minStarRating",
+      "refrigerant",
+      "marketAvailability",
+      "onlyActive",
+      "electricityRateAud",
+      "maxItems"
+    ],
+    "map": {
+      "query": "query",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "CVhhnjww3fS5GtIOs",
+    "slug": "csastaraipulse-csa-star-ai-iso42001-cloud-registry-api",
+    "title": "CsaStarAiPulse — CSA STAR, STAR for AI & ISO 42001 API",
+    "url": "https://apify.com/clestigon/csastaraipulse-csa-star-ai-iso42001-cloud-registry-api",
+    "description": "",
+    "category": "compliance",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "query",
+      "organizationSlug",
+      "programFilter",
+      "onlyStarForAi",
+      "onlyLevel2Audited",
+      "onlyCurrentListings",
+      "maxItems"
+    ],
+    "map": {
+      "query": "query",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "ed5bignf2olKGCww6",
+    "slug": "lbczeropulse-ilfi-living-building-zero-carbon-aec-api",
+    "title": "LbcZeroPulse — ILFI LBC, Zero Carbon & AEC Team Roster API",
+    "url": "https://apify.com/clestigon/lbczeropulse-ilfi-living-building-zero-carbon-aec-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "program",
+      "query",
+      "country",
+      "projectSlug",
+      "minAreaSqFt",
+      "requireTeamRoster",
+      "maxItems"
+    ],
+    "map": {
+      "query": "query",
+      "country": "country",
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "NCxmegKmnah7Tkb1w",
+    "slug": "isccbiopulse-iscc-eu-plus-corsia-biofuels-saf-api",
+    "title": "IsccBioPulse — ISCC EU, PLUS & CORSIA SAF/Biofuels API",
+    "url": "https://apify.com/clestigon/isccbiopulse-iscc-eu-plus-corsia-biofuels-saf-api",
+    "description": "",
+    "category": "supply-chain",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "registryCategory",
+      "scheme",
+      "query",
+      "country",
+      "dispatchDate",
+      "maxItems"
+    ],
+    "map": {
+      "query": "query",
+      "country": "country",
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "3uy14Y0T7Rnck8ZcO",
+    "slug": "wraswaterpulse-uk-wras-bs6920-water-fittings-api",
+    "title": "WrasWaterPulse — UK WRAS & BS 6920 Water Fittings API",
+    "url": "https://apify.com/clestigon/wraswaterpulse-uk-wras-bs6920-water-fittings-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "query",
+      "approvalNumber",
+      "sectionCode",
+      "categoryType",
+      "manufacturer",
+      "bs6920Only",
+      "minTempC",
+      "expiryStatus",
+      "maxResults",
+      "maxPages"
+    ],
+    "map": {
+      "query": "query",
+      "country": null,
+      "maxItems": "maxPages"
+    }
+  },
+  {
+    "id": "RWkmqx1g7zsUvmWej",
+    "slug": "redbookfirepulse-lpcb-redbooklive-fire-security-api",
+    "title": "RedBookFirePulse — UK LPCB RedBookLive Fire & Security API",
+    "url": "https://apify.com/clestigon/redbookfirepulse-lpcb-redbooklive-fire-security-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "query",
+      "certificateNo",
+      "domain",
+      "lpsStandard",
+      "country",
+      "company",
+      "maxResults",
+      "maxPages"
+    ],
+    "map": {
+      "query": "query",
+      "country": "country",
+      "maxItems": "maxPages"
+    }
+  },
+  {
+    "id": "vRj1LhSBOK9mvKcD3",
+    "slug": "wificertpulse-wifi-alliance-certified-products-api",
+    "title": "WifiCertPulse — Wi-Fi Alliance Certified & Wi-Fi 7 API",
+    "url": "https://apify.com/clestigon/wificertpulse-wifi-alliance-certified-products-api",
+    "description": "",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "query",
+      "cid",
+      "company",
+      "wifiGeneration",
+      "category",
+      "supports6GHzOnly",
+      "wpa3EnterpriseOnly",
+      "maxResults",
+      "maxPages"
+    ],
+    "map": {
+      "query": "query",
+      "country": null,
+      "maxItems": "maxPages"
+    }
+  },
+  {
+    "id": "wEb6lSYZwWa4Fl4in",
+    "slug": "bacnetbtlpulse-ashrae-135-bacnet-btl-listed-products-api",
+    "title": "BacnetBtlPulse — ASHRAE 135 BACnet BTL BMS Products API",
+    "url": "https://apify.com/clestigon/bacnetbtlpulse-ashrae-135-bacnet-btl-listed-products-api",
+    "description": "",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "query",
+      "btlNumber",
+      "vendor",
+      "deviceProfile",
+      "minProtocolRevision",
+      "bacnetScOnly",
+      "country",
+      "maxResults",
+      "maxPages"
+    ],
+    "map": {
+      "query": "query",
+      "country": "country",
+      "maxItems": "maxPages"
     }
   }
 ]

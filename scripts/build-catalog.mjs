@@ -12,13 +12,29 @@ const res = await fetch('https://api.apify.com/v2/acts?limit=100&my=1', {
 if (!res.ok) throw new Error('list failed ' + res.status);
 const items = (await res.json()).data.items;
 
+// The list endpoint omits isPublic (always false) -> fetch per-actor detail.
+for (const a of items) {
+  try {
+    const d = await fetch(`https://api.apify.com/v2/acts/${a.id}`, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
+    if (d.ok) {
+      const det = (await d.json()).data;
+      a.isPublic = det.isPublic === true;
+      if (det.title) a.title = det.title;
+    }
+  } catch {}
+}
+
 const CATEGORY = (n) => {
   if (/greenpulse|bimpulse|wellpulse|breeam|eurovent|coolroof|srcc|phius|spotpulse/.test(n)) return 'green-building';
   if (/ecodeclare|epeat|blueangel|greenseal|keymark/.test(n)) return 'product-certification';
   if (/gots|pefc/.test(n)) return 'supply-chain';
   if (/sgbc|geca|greentag|scsfloor|criglp/.test(n)) return 'regional-ecolabels';
-  if (/tcocert|passivehouse/.test(n)) return 'product-certification';
-  if (/echa|fedramp/.test(n)) return 'compliance';
+  if (/tcocert|passivehouse|wraswater|redbookfire|wificert|gemsenergy/.test(n)) return 'product-certification';
+  if (/echa|fedramp|csastar|smdrmed/.test(n)) return 'compliance';
+  if (/lbczero|bacnetbtl/.test(n)) return 'green-building';
+  if (/isccbio/.test(n)) return 'supply-chain';
   return 'other';
 };
 
