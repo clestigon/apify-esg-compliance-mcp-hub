@@ -1,6 +1,6 @@
 # Apify ESG Compliance MCP Hub
 
-> One MCP server, 35 production Apify actors for **ESG, green-building certification, ecolabel and supply-chain traceability** data.
+> One MCP server, 38 production Apify actors for **ESG, green-building certification, ecolabel and supply-chain traceability** data.
 
 Ask your AI agent plain questions — it picks the right registry, runs the actor, and hands back structured records.
 
@@ -83,6 +83,7 @@ Resource: `esg://catalog` returns the full machine-readable catalog (slug, id, c
 | [`breeampulse-greenbooklive-breeam-epd-api`](https://apify.com/clestigon/breeampulse-greenbooklive-breeam-epd-api) | BreeamPulse — BRE GreenBookLive, BREEAM & EN 15804 EPD API |
 | [`coolroofpulse-crrc-roof-wall-sri-directory-api`](https://apify.com/clestigon/coolroofpulse-crrc-roof-wall-sri-directory-api) | CoolRoofPulse — CRRC Cool Roof & Wall SRI Directory API |
 | [`euroventpulse-hvac-datacenter-cooling-prodbim-api`](https://apify.com/clestigon/euroventpulse-hvac-datacenter-cooling-prodbim-api) | EuroventPulse — Certified HVAC, Data Center Cooling & BIM API |
+| [`ghgscopepulse-us-epa-ghgrp-scope1-carbon-parent-api`](https://apify.com/clestigon/ghgscopepulse-us-epa-ghgrp-scope1-carbon-parent-api) | GhgScopePulse - US EPA GHGRP Scope 1 Carbon & Parent API |
 | [`greenpulse-edge-green-buildings-esg-leads-api`](https://apify.com/clestigon/greenpulse-edge-green-buildings-esg-leads-api) | GreenPulse — EDGE Green Buildings & ESG Leads API |
 | [`lbczeropulse-ilfi-living-building-zero-carbon-aec-api`](https://apify.com/clestigon/lbczeropulse-ilfi-living-building-zero-carbon-aec-api) | LbcZeroPulse — ILFI LBC, Zero Carbon & AEC Team Roster API |
 | [`phiuspulse-passive-building-windows-hrv-api`](https://apify.com/clestigon/phiuspulse-passive-building-windows-hrv-api) | PhiusPulse — PHIUS Passive Building Windows & HRV/ERV API |
@@ -99,6 +100,7 @@ Resource: `esg://catalog` returns the full machine-readable catalog (slug, id, c
 | [`gemsenergypulse-australia-nz-gems-energy-rating-api`](https://apify.com/clestigon/gemsenergypulse-australia-nz-gems-energy-rating-api) | GemsEnergyPulse — Australia & NZ GEMS Energy Rating API |
 | [`greensealpulse-certified-pfas-free-products-facilities-api`](https://apify.com/clestigon/greensealpulse-certified-pfas-free-products-facilities-api) | GreenSealPulse — Green Seal PFAS-Free Products & Facilities API |
 | [`keymarkpulse-cen-heat-pump-solar-keymark-api`](https://apify.com/clestigon/keymarkpulse-cen-heat-pump-solar-keymark-api) | KeymarkPulse — CEN Heat Pump & Solar KEYMARK Certified API |
+| [`lorawanpulse-lorawan-certified-devices-members-api`](https://apify.com/clestigon/lorawanpulse-lorawan-certified-devices-members-api) | LoraWanPulse - LoRaWAN Certified Devices & Members B2B API |
 | [`passivehousepulse-phi-certified-components-phpp-api`](https://apify.com/clestigon/passivehousepulse-phi-certified-components-phpp-api) | PassiveHousePulse — PHI Certified Components 2.0 & PHPP API |
 | [`redbookfirepulse-lpcb-redbooklive-fire-security-api`](https://apify.com/clestigon/redbookfirepulse-lpcb-redbooklive-fire-security-api) | RedBookFirePulse — UK LPCB RedBookLive Fire & Security API |
 | [`tcocertpulse-tco-certified-gen10-green-it-hardware-api`](https://apify.com/clestigon/tcocertpulse-tco-certified-gen10-green-it-hardware-api) | TcoCertPulse — TCO Certified Gen 10 Green IT Hardware API |
@@ -124,6 +126,7 @@ Resource: `esg://catalog` returns the full machine-readable catalog (slug, id, c
 
 | Actor | What it returns |
 |---|---|
+| [`aeroadpulse-faa-airworthiness-directives-safety-api`](https://apify.com/clestigon/aeroadpulse-faa-airworthiness-directives-safety-api) | AeroAdPulse - FAA Airworthiness Directives & Safety API |
 | [`csastaraipulse-csa-star-ai-iso42001-cloud-registry-api`](https://apify.com/clestigon/csastaraipulse-csa-star-ai-iso42001-cloud-registry-api) | CsaStarAiPulse — CSA STAR, STAR for AI & ISO 42001 API |
 | [`echasvhcpulse-eu-reach-svhc-echa-chem-api`](https://apify.com/clestigon/echasvhcpulse-eu-reach-svhc-echa-chem-api) | EchaSvhcPulse — EU REACH SVHC 253 & ECHA CHEM API |
 | [`fedramppulse-us-fedramp-marketplace-3pao-cloud-api`](https://apify.com/clestigon/fedramppulse-us-fedramp-marketplace-3pao-cloud-api) | FedRampPulse — US FedRAMP Marketplace & 3PAO Cloud API |

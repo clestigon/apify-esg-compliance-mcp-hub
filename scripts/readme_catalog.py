@@ -15,7 +15,6 @@ for c in order:
 
 new = '## Actor catalog\n\n' + '\n'.join(blocks) + '\n\n'
 rd2 = re.sub(r'## Actor catalog.*?(?=## Pricing)', lambda m: new, rd, flags=re.S)
-rd2 = rd2.replace('One MCP server, 22 production Apify actors', 'One MCP server, 26 production Apify actors')
-rd2 = rd2.replace('22 production Apify actors', '26 production Apify actors')
+rd2 = re.sub(r'One MCP server, \d+ production Apify actors', 'One MCP server, %d production Apify actors' % len(cat), rd2)
 open('README.md', 'w', encoding='utf-8').write(rd2)
 print('actors', len(cat), '| sections', len(blocks), '| compliance', sum(1 for a in cat if a['category'] == 'compliance'))

@@ -1,4 +1,4 @@
-import fs from 'node:fs';
+﻿import fs from 'node:fs';
 
 const token = fs.readFileSync('E:/OpenClaw Workspace/tmp/.apify_token', 'utf8').trim();
 const schemaMap = JSON.parse(
@@ -22,6 +22,7 @@ for (const a of items) {
       const det = (await d.json()).data;
       a.isPublic = det.isPublic === true;
       if (det.title) a.title = det.title;
+      if (det.description) a.description = det.description;
     }
   } catch {}
 }
@@ -32,13 +33,15 @@ const CATEGORY = (n) => {
   if (/gots|pefc/.test(n)) return 'supply-chain';
   if (/sgbc|geca|greentag|scsfloor|criglp/.test(n)) return 'regional-ecolabels';
   if (/tcocert|passivehouse|wraswater|redbookfire|wificert|gemsenergy/.test(n)) return 'product-certification';
-  if (/echa|fedramp|csastar|smdrmed/.test(n)) return 'compliance';
+  if (/echa|fedramp|csastar|smdrmed|aeroad/.test(n)) return 'compliance';
+  if (/lorawan/.test(n)) return 'product-certification';
+  if (/ghgscope/.test(n)) return 'green-building';
   if (/lbczero|bacnetbtl/.test(n)) return 'green-building';
   if (/isccbio/.test(n)) return 'supply-chain';
   return 'other';
 };
 
-const TEXT = ['query', 'searchQuery', 'keyword', 'searchKeyword', 'manufacturerQuery', 'brandKeyword', 'certificateHolder', 'producer', 'productQuery'];
+const TEXT = ['query', 'searchQuery', 'keyword', 'searchKeyword', 'manufacturerQuery', 'brandKeyword', 'certificateHolder', 'producer', 'productQuery', 'facilityName', 'parentCompany', 'manufacturer'];
 const COUNTRY = ['country', 'countryFilter'];
 const MAX = ['maxItems', 'maxPages'];
 
