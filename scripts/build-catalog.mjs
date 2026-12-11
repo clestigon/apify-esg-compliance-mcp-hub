@@ -33,7 +33,7 @@ const CATEGORY = (n) => {
   if (/gots|pefc/.test(n)) return 'supply-chain';
   if (/sgbc|geca|greentag|scsfloor|criglp/.test(n)) return 'regional-ecolabels';
   if (/tcocert|passivehouse|wraswater|redbookfire|wificert|gemsenergy/.test(n)) return 'product-certification';
-  if (/echa|fedramp|csastar|smdrmed|aeroad/.test(n)) return 'compliance';
+  if (/echa|fedramp|csastar|smdrmed|aeroad|ukmcab/.test(n)) return 'compliance';
   if (/lorawan/.test(n)) return 'product-certification';
   if (/ghgscope/.test(n)) return 'green-building';
   if (/lbczero|bacnetbtl/.test(n)) return 'green-building';
@@ -41,7 +41,7 @@ const CATEGORY = (n) => {
   return 'other';
 };
 
-const TEXT = ['query', 'searchQuery', 'keyword', 'searchKeyword', 'manufacturerQuery', 'brandKeyword', 'certificateHolder', 'producer', 'productQuery', 'facilityName', 'parentCompany', 'manufacturer'];
+const TEXT = ['query', 'searchQuery', 'keyword', 'keywords', 'searchKeyword', 'manufacturerQuery', 'brandKeyword', 'certificateHolder', 'producer', 'productQuery', 'facilityName', 'parentCompany', 'manufacturer'];
 const COUNTRY = ['country', 'countryFilter'];
 const MAX = ['maxItems', 'maxPages'];
 

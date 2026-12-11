@@ -750,7 +750,7 @@
     "url": "https://apify.com/clestigon/wraswaterpulse-uk-wras-bs6920-water-fittings-api",
     "description": "Extract structured UK WRAS Approvals Directory & BS 6920-1:2014 potable water fittings and non-metallic material compliance certificates via Pure HTTP.",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "query",
@@ -777,7 +777,7 @@
     "url": "https://apify.com/clestigon/redbookfirepulse-lpcb-redbooklive-fire-security-api",
     "description": "Extract structured UK BRE Global LPCB RedBookLive fire protection, security, LPS 1014/1048/1175 installer and product approval certificates via Pure HTTP.",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "query",
@@ -802,7 +802,7 @@
     "url": "https://apify.com/clestigon/wificertpulse-wifi-alliance-certified-products-api",
     "description": "Extract structured Wi-Fi Alliance Certified product records (CID WFA numbers, Wi-Fi 7 / 6E / 6 generation, 6 GHz spectrum, WPA3-Enterprise 192-bit, Passpoint) via Pure HTTP.",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "query",
@@ -828,7 +828,7 @@
     "url": "https://apify.com/clestigon/bacnetbtlpulse-ashrae-135-bacnet-btl-listed-products-api",
     "description": "Extract structured ASHRAE Standard 135 BACnet Testing Laboratories (BTL) listed BMS controllers, BACnet/SC secure hubs, device profiles, and protocol revisions via Pure HTTP.",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "query",
@@ -854,7 +854,7 @@
     "url": "https://apify.com/clestigon/lorawanpulse-lorawan-certified-devices-members-api",
     "description": "Extract LoRa Alliance certified IoT devices, LoRaWAN 1.0.x specs, regional frequency bands, member company websites, and authorized test houses via pure HTTP.",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "mode",
@@ -917,6 +917,34 @@
     ],
     "map": {
       "query": "facilityName",
+      "country": null,
+      "maxItems": null
+    }
+  },
+  {
+    "id": "kpJV74g1rXnDD8IhA",
+    "slug": "ukmcabpulse-ukca-approved-bodies-registry-api",
+    "title": "UkMcabPulse — UKCA Approved Bodies & Conformity Registry API",
+    "url": "https://apify.com/clestigon/ukmcabpulse-ukca-approved-bodies-registry-api",
+    "description": "Extract UK Government UKMCAB conformity assessment bodies with body numbers, legislative areas, MRA countries, addresses, emails, phones, websites, and schedules.",
+    "category": "compliance",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "keywords",
+      "legislativeAreas",
+      "bodyTypes",
+      "registeredOfficeLocations",
+      "mraCountries",
+      "sort",
+      "maxResults",
+      "includeDetails",
+      "concurrency",
+      "requestTimeoutSecs",
+      "onlyNewSinceLastRun"
+    ],
+    "map": {
+      "query": "keywords",
       "country": null,
       "maxItems": null
     }
