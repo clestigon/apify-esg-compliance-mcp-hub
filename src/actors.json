@@ -948,5 +948,114 @@
       "country": null,
       "maxItems": null
     }
+  },
+  {
+    "id": "IA57YR9OJEVR9s9v5",
+    "slug": "cactatrialpulse-health-canada-clinical-trials-sponsors-api",
+    "title": "CaCtaTrialPulse — Health Canada Clinical Trials & CTA API",
+    "url": "https://apify.com/clestigon/cactatrialpulse-health-canada-clinical-trials-sponsors-api",
+    "description": "Extract authorized Health Canada Clinical Trials (CTDB), No Objection Letter dates, drug products, medical conditions, and 1,900+ pharma sponsors via JSON API.",
+    "category": "compliance",
+    "isPublic": true,
+    "schemaKnown": true,
+    "inputFields": [
+      "mode",
+      "searchQuery",
+      "sponsor",
+      "medicalCondition",
+      "drugBrand",
+      "status",
+      "studyPopulation",
+      "nolDateFrom",
+      "nolDateTo",
+      "onlyNewSinceLastRun",
+      "maxItems"
+    ],
+    "map": {
+      "query": "searchQuery",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "Wp1KPFNIFuxm2kYLW",
+    "slug": "saferchoicepulse-us-epa-safer-choice-certified-products-api",
+    "title": "SaferChoicePulse — US EPA Safer Choice Certified Goods API",
+    "url": "https://apify.com/clestigon/saferchoicepulse-us-epa-safer-choice-certified-products-api",
+    "description": "Extract 2,000+ US EPA Safer Choice certified cleaning, industrial, and fragrance-free products with UPC barcodes, sectors, and partner companies via JSON API.",
+    "category": "product-certification",
+    "isPublic": true,
+    "schemaKnown": true,
+    "inputFields": [
+      "mode",
+      "searchQuery",
+      "partner",
+      "sector",
+      "productType",
+      "fragranceFreeOnly",
+      "outdoorUseOnly",
+      "partnerSinceMin",
+      "onlyNewSinceLastRun",
+      "maxItems"
+    ],
+    "map": {
+      "query": "searchQuery",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "yZhOqchOUfQf8L88c",
+    "slug": "scilchempulse-us-epa-safer-chemical-ingredients-cas-api",
+    "title": "ScilChemPulse — US EPA Safer Chemical Ingredients (CAS API)",
+    "url": "https://apify.com/clestigon/scilchempulse-us-epa-safer-chemical-ingredients-cas-api",
+    "description": "Search and bulk-verify 980+ US EPA Safer Chemical Ingredients List (SCIL) substances by CAS number, IUPAC/trade name, functional class, and green-circle safety tier. Pure HTTP, MCP-ready JSON API.",
+    "category": "product-certification",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "mode",
+      "casNumbers",
+      "searchQuery",
+      "functionalClass",
+      "safetyCode",
+      "excludeCaveats",
+      "onlyNewSinceLastRun",
+      "stateStoreName",
+      "maxItems"
+    ],
+    "map": {
+      "query": "searchQuery",
+      "country": null,
+      "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "Y4fFGdmQ6CQUtH7eg",
+    "slug": "energystarbldgpulse-us-epa-energy-star-buildings-plants-api",
+    "title": "EnergyStarBldgPulse — US EPA ENERGY STAR Buildings & Plants",
+    "url": "https://apify.com/clestigon/energystarbldgpulse-us-epa-energy-star-buildings-plants-api",
+    "description": "Extract US EPA ENERGY STAR certified commercial buildings & industrial plants with 1-100 energy scores, floor area (sq ft), building owners, property managers, and certification history (up to 2026). Pure HTTP, MCP-ready.",
+    "category": "green-building",
+    "isPublic": false,
+    "schemaKnown": true,
+    "inputFields": [
+      "mode",
+      "state",
+      "certificationYear",
+      "propertyType",
+      "ownerOrManager",
+      "searchQuery",
+      "minScore",
+      "minFloorAreaSqFt",
+      "onlyNewSinceLastRun",
+      "stateStoreName",
+      "maxItems"
+    ],
+    "map": {
+      "query": "searchQuery",
+      "country": null,
+      "maxItems": "maxItems"
+    }
   }
 ]
