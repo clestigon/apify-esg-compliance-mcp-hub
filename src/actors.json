@@ -879,7 +879,7 @@
     "url": "https://apify.com/clestigon/aeroadpulse-faa-airworthiness-directives-safety-api",
     "description": "Extract official US FAA Airworthiness Directives (ADs), final rules, NPRMs, manufacturer applicability, effective dates, and official PDFs via pure HTTP JSON.",
     "category": "compliance",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "query",
@@ -902,7 +902,7 @@
     "url": "https://apify.com/clestigon/ghgscopepulse-us-epa-ghgrp-scope1-carbon-parent-api",
     "description": "Extract verified US EPA GHGRP Scope 1 carbon emissions (CO2e by gas & sector), parent company ownership percentages, NAICS codes, and facility coordinates. Pure HTTP, MCP-ready.",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "reportingYear",
@@ -928,7 +928,7 @@
     "url": "https://apify.com/clestigon/ukmcabpulse-ukca-approved-bodies-registry-api",
     "description": "Extract UK Government UKMCAB conformity assessment bodies with body numbers, legislative areas, MRA countries, addresses, emails, phones, websites, and schedules.",
     "category": "compliance",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "keywords",
