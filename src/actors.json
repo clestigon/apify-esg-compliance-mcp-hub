@@ -1011,7 +1011,7 @@
     "url": "https://apify.com/clestigon/scilchempulse-us-epa-safer-chemical-ingredients-cas-api",
     "description": "Search and bulk-verify 980+ US EPA Safer Chemical Ingredients List (SCIL) substances by CAS number, IUPAC/trade name, functional class, and green-circle safety tier. Pure HTTP, MCP-ready JSON API.",
     "category": "product-certification",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "mode",
@@ -1037,7 +1037,7 @@
     "url": "https://apify.com/clestigon/energystarbldgpulse-us-epa-energy-star-buildings-plants-api",
     "description": "Extract US EPA ENERGY STAR certified commercial buildings & industrial plants with 1-100 energy scores, floor area (sq ft), building owners, property managers, and certification history (up to 2026). Pure HTTP, MCP-ready.",
     "category": "green-building",
-    "isPublic": false,
+    "isPublic": true,
     "schemaKnown": true,
     "inputFields": [
       "mode",
@@ -1056,6 +1056,54 @@
       "query": "searchQuery",
       "country": null,
       "maxItems": "maxItems"
+    }
+  },
+  {
+    "id": "4Xbug4NRLIbRnLTjH",
+    "slug": "fdafcnpulse-us-fda-food-contact-substances-fcn-api",
+    "title": "FdaFcnPulse — US FDA Food Contact Substances (FCN) API",
+    "url": "https://apify.com/clestigon/fdafcnpulse-us-fda-food-contact-substances-fcn-api",
+    "description": "Extract US FDA Effective Food Contact Substance (FCN) Notifications: FCN numbers, CAS numbers, manufacturer-specific notifiers, intended uses, limitations, and NEPA/FONSI decisions. Pure HTTP API with CAS batch screening and MCP support.",
+    "category": "other",
+    "isPublic": true,
+    "schemaKnown": false,
+    "inputFields": [],
+    "map": {
+      "query": null,
+      "country": null,
+      "maxItems": null
+    }
+  },
+  {
+    "id": "hPnLq6swtzN6r1QnT",
+    "slug": "fdagraspulse-us-fda-gras-notices-food-safety-api",
+    "title": "FdaGrasPulse — US FDA GRAS Notices & Food Safety API",
+    "url": "https://apify.com/clestigon/fdagraspulse-us-fda-gras-notices-food-safety-api",
+    "description": "Extract US FDA GRAS (Generally Recognized As Safe) Notices: GRN numbers, substances, intended uses, notifier companies & HQ addresses, filing/closure dates, and FDA No Questions status. Pure HTTP API with batch ingredient screening and MCP ",
+    "category": "other",
+    "isPublic": true,
+    "schemaKnown": false,
+    "inputFields": [],
+    "map": {
+      "query": null,
+      "country": null,
+      "maxItems": null
+    }
+  },
+  {
+    "id": "MmBMJ5W9DQxax5L2u",
+    "slug": "fdafoodaddpulse-us-fda-substances-added-to-food-api",
+    "title": "FdaFoodAddPulse — US FDA Substances Added to Food API",
+    "url": "https://apify.com/clestigon/fdafoodaddpulse-us-fda-substances-added-to-food-api",
+    "description": "Extract 3,970+ US FDA Substances Added to Food (formerly EAFUS): CAS numbers, substance synonyms, technical effects (sweetener, preservative, emulsifier), and 21 CFR regulatory citations. Pure HTTP API with batch CAS screening and MCP suppo",
+    "category": "other",
+    "isPublic": true,
+    "schemaKnown": false,
+    "inputFields": [],
+    "map": {
+      "query": null,
+      "country": null,
+      "maxItems": null
     }
   }
 ]

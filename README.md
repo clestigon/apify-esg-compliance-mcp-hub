@@ -1,6 +1,6 @@
 ﻿# Apify ESG Compliance MCP Hub
 
-> One MCP server, 43 production Apify actors for **ESG, green-building certification, ecolabel and supply-chain traceability** data.
+> One MCP server, 46 production Apify actors for **ESG, green-building certification, ecolabel and supply-chain traceability** data.
 
 Ask your AI agent plain questions — it picks the right registry, runs the actor, and hands back structured records.
 
@@ -92,6 +92,9 @@ Resource: `esg://catalog` returns the full machine-readable catalog (slug, id, c
 | [`wellpulse-iwbi-well-certified-buildings-esg-leads-api`](https://apify.com/clestigon/wellpulse-iwbi-well-certified-buildings-esg-leads-api) | WellPulse — IWBI WELL Certified Healthy Buildings & ESG API |
 | [`saferchoicepulse-us-epa-safer-choice-certified-products-api`](https://apify.com/clestigon/saferchoicepulse-us-epa-safer-choice-certified-products-api) | SaferChoicePulse — US EPA Safer Choice Certified Products & Partners API |
 | [`scilchempulse-us-epa-safer-chemical-ingredients-cas-api`](https://apify.com/clestigon/scilchempulse-us-epa-safer-chemical-ingredients-cas-api) | ScilChemPulse — US EPA Safer Chemical Ingredients (CAS) API |
+| [`fdafcnpulse-us-fda-food-contact-substances-fcn-api`](https://apify.com/clestigon/fdafcnpulse-us-fda-food-contact-substances-fcn-api) | FdaFcnPulse — US FDA Food Contact Substances (FCN) Notifications API |
+| [`fdagraspulse-us-fda-gras-notices-food-safety-api`](https://apify.com/clestigon/fdagraspulse-us-fda-gras-notices-food-safety-api) | FdaGrasPulse — US FDA GRAS Notices & Food Safety API |
+| [`fdafoodaddpulse-us-fda-substances-added-to-food-api`](https://apify.com/clestigon/fdafoodaddpulse-us-fda-substances-added-to-food-api) | FdaFoodAddPulse — US FDA Substances Added to Food (21 CFR) API |
 ### product-certification
 
 | Actor | What it returns |
